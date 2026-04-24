@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Practice Activity</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    
+    <form onsubmit="authenticate()">
+      <h1>Please log in</h1>
+      <label> Username: </label>
+      <input type="text" id="uname" placeholder="Enter Username" required>
+      <br>
+      <br>
+      <label> Password: </label>
+      <input type="text" id="password" placeholder="Enter password" required>
+      <br>
+      <br>
+      <input type="submit" value="login">
+    </form>
+    
+    <script>
+      function authenticate(){
+        var sapphire1 = document.getElementById('uname').value ;
+        var sapphire2 = document.getElementById('password').value ;
+        if ( sapphire1  === 'TheAmerican'){
+        if ( sapphire2 === 'July4' )
+        alert("Welcome " + sapphire1 + "!")
+        }else{
+          alert("Incorrect username/password");
+        }
+      }
+    </script>
+    
+  </body>
+</html>
